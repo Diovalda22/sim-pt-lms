@@ -1,0 +1,25 @@
+### TODO Januari 2024
+
+- [x] Batch validasi di Surat Jalan, Kirim Barang (wajib di pilih)
+- [x] Ubah Harga Beli product dari Faktur Pembelian bukan dari PO
+  - [x] Surat Penerimaan Barang berubah dari PO menjadi Faktur Penjualan
+- [x] Surat Jalan cetak 3x
+- [x] Field Harga Beli bisa koma max 2 digit
+- [x] Riwayat Harga & Diskon Terakhir
+- [x] Laporan Stock Kemenkes
+- [x] Laporan Faktur Penjualan
+- [x] Laporan Stock Product customer dan supplier kebalik
+- [x] Link Product di setiap view yang ada relasi product nya
+- [ ] Batasan Admin & Super Admin
+  - [ ] Super Admin Bisa Approve / Publish
+  - [ ] Fitur Faktur Penjualan Publish/Unpublish
+  - [ ] Fitur Faktur Penjualan Payment Publish/Unpublish
+  - [ ] Fitur Faktur Pembelian Publish/Unpublish
+  - [ ] Fitur Faktur Pembelian Payment Publish/Unpublish
+- [x] Laporan Faktur Penjualan di tambah field DPP dan Ongkir Faktur
+- [x] Laporan Faktur Penjualan customer_id tidak mandatory
+- [x] yang sudah lunas
+- [x] Pembulatan Faktur  >= 0.5 ke atas, < 0.5 ke bawah
+- [x] Font Faktur Penjualan & Surat Jalan diperkecil
+- [x] Laporan Kemenkes Supplier di ambil dari Penerimaan Barang
+- [x] Cek riwayat harga tidak sesuai customer

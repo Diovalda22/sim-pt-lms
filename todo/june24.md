@@ -1,0 +1,8 @@
+-[x] Transaksi Dibuat Depdrop sesuai dengan akun pengeluaran, contoh : Beban Operasional -> Biaya Pemasaran -> Biaya Promosi
+-[x] Laporan pengeluaran dibuat lebih lengkap sesuai dengan level akun nya.
+-[x] Faktur Penjualan/Pembelian ditampilkan juga nama perusahaannya di laporannya
+-[x] Jenis Surat Jalan Type ditambah Kosong.
+-[x] PO ditambah ditambah inputan nama pemesannya.
+-[x] Laporan Stock Produk Kemenkes di tampilkan catatan dari item surat jalan
+-[x] Tombol Arsip Batch di Stock Opname Scroll setelah klik, harusnya tidak scroll
+-[x] Date & Due Date Faktur Penjualan / Pembelian / Payment dibuat Range
